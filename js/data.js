@@ -4,7 +4,7 @@ window.DOSMOTR = {
     telegram: 'https://t.me/kzya13',
     mail: 'mailto:arina.lukinskaya13@mail.ru',
     behance: 'https://www.behance.net/lknsk',
-    resume: 'https://drive.google.com/file/d/1sYWyoznGUgc8Psy2Ye69pcvTiWyTW1C7/view?usp=sharing'
+    resume: 'https://drive.google.com/file/d/1lrDj5GlckRKL7b_zn8sE836g6IC_0vDx/view?usp=sharing'
   },
 
   defaultTo: 'РАБОТА МЕЧТЫ',
