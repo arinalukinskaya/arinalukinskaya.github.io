@@ -169,6 +169,12 @@
   });
 
 
+  /* ссылка «Перейти к работам без игры»: после перехода фокус встаёт на заголовок, чтобы Tab шёл по карточкам */
+  const skip = $('.skip-link');
+  if (skip) skip.addEventListener('click', () => {
+    setTimeout(() => { const h = $('#works-title'); if (h) h.focus({ preventScroll: true }); }, 60);
+  });
+
   /* ---------- Все работы ---------- */
   const works = $('[data-works]');
   D.cases.forEach(c => {

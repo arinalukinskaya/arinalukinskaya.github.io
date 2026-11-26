@@ -29,7 +29,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Rubik:wght@400;500;700&family=Rubik+Mono+One&family=Seymour+One&display=swap&subset=cyrillic" rel="stylesheet">
   <link rel="preload" as="image" href="assets/img/scene-start.webp" type="image/webp">
-  <link rel="stylesheet" href="css/main.css?v=154">
+  <link rel="stylesheet" href="css/main.css?v=158">
 </head>
 <body data-scene="splash">
   <a class="skip-link" href="#works">Перейти к&nbsp;работам без игры</a>
@@ -327,9 +327,9 @@
     </section>
 
     <!-- Все работы -->
-    <section class="scene scene--works" data-scene-id="works" aria-labelledby="works-title">
+    <section class="scene scene--works" id="works" tabindex="-1" data-scene-id="works" aria-labelledby="works-title">
       <div class="works">
-        <h2 id="works-title" class="works__title">Все работы</h2>
+        <h2 id="works-title" class="works__title" tabindex="-1">Все работы</h2>
         <ul class="works__grid" data-works></ul>
 
         <aside class="contact" aria-labelledby="contact-title">
@@ -381,6 +381,6 @@
   <script src="js/sound.js?v=150" defer></script>
   <script src="js/belt.js?v=150" defer></script>
   <script src="js/case.js?v=153" defer></script>
-  <script src="js/app.js?v=155" defer></script>
+  <script src="js/app.js?v=158" defer></script>
 </body>
 </html>

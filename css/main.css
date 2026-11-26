@@ -1069,3 +1069,6 @@ body:not([data-scene="case"]) .case-quip { display: none; }
   .work-card__meta { font-size: 10px; }
   .work-card__foot { font-size: 9.5px; letter-spacing: .3px; padding-top: 8px; }
 }
+
+/* v158: фокус-цели ссылки пропуска игры без рамки */
+#works:focus, .works__title:focus { outline: none; }
