@@ -1,0 +1,20 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="308" height="120" viewBox="0 0 308 120" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="&#208;&#159;&#209;&#131;&#208;&#187;&#209;&#140;&#209;&#129; &#208;&#178;&#208;&#190;&#208;&#186;&#209;&#128;&#209;&#131;&#208;&#179; &#208;&#191;&#208;&#176;&#209;&#129;&#208;&#191;&#208;&#190;&#209;&#128;&#209;&#130;&#208;&#176;" filter="url(#filter0_d_0_117)">
+<mask id="stroke0_0_117" fill="white">
+<path d="M294 60C294 85.4051 231.32 106 154 106C76.6801 106 14 85.4051 14 60C14 34.5949 76.6801 14 154 14C231.32 14 294 34.5949 294 60Z"/>
+</mask>
+<ellipse cx="154" cy="60" rx="140" ry="46" stroke-width="6" stroke="#FFE68C" mask="url(#stroke0_0_117)"/>
+</g>
+<defs>
+<filter id="filter0_d_0_117" x="0" y="0" width="308" height="120" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
+<feMorphology radius="2" operator="dilate" in="SourceAlpha" result="effect1_dropShadow_0_117"/>
+<feOffset/>
+<feGaussianBlur stdDeviation="6"/>
+<feColorMatrix type="matrix" values="0 0 0 0 1 0 0 0 0 0.85 0 0 0 0 0.4 0 0 0 0.9 0"/>
+<feBlend mode="normal" in2="BackgroundImageFix" result="effect1_dropShadow_0_117"/>
+<feBlend mode="normal" in="SourceGraphic" in2="effect1_dropShadow_0_117" result="shape"/>
+</filter>
+</defs>
+</svg>

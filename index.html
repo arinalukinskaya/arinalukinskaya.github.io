@@ -1,0 +1,386 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Досмотр — интерактивное портфолио Арины Лукинской</title>
+  <meta name="description" content="Дизайнер спецпроектов и UX/UI. Пройдите досмотр: 8&nbsp;лотков, 8&nbsp;проектов, один сержант.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://arinalukinskaya.github.io/">
+  <link rel="canonical" href="https://arinalukinskaya.github.io/">
+  <meta property="og:title" content="Досмотр — интерактивное портфолио Арины Лукинской">
+  <meta property="og:description" content="Дизайнер спецпроектов и UX/UI. Пройдите досмотр: 8&nbsp;лотков, 8&nbsp;проектов, один сержант.">
+  <meta property="og:image" content="https://arinalukinskaya.github.io/assets/og.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="theme-color" content="#17141f">
+  <meta property="og:locale" content="ru_RU">
+  <meta property="og:site_name" content="Досмотр">
+  <meta property="og:image:alt" content="Сержант досмотра и табло «Куда: работа мечты»">
+  <meta name="twitter:title" content="Досмотр — интерактивное портфолио Арины Лукинской">
+  <meta name="twitter:description" content="Дизайнер спецпроектов и UX/UI. Пройдите досмотр: 8 лотков, 8 проектов, один сержант.">
+  <meta name="twitter:image" content="https://arinalukinskaya.github.io/assets/og.jpg">
+  <meta name="author" content="Арина Лукинская">
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png">
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Rubik:wght@400;500;700&family=Rubik+Mono+One&family=Seymour+One&display=swap&subset=cyrillic" rel="stylesheet">
+  <link rel="preload" as="image" href="assets/img/scene-start.webp" type="image/webp">
+  <link rel="stylesheet" href="css/main.css?v=154">
+</head>
+<body data-scene="splash">
+  <a class="skip-link" href="#works">Перейти к&nbsp;работам без игры</a>
+
+  <!-- ===== Шапка (общая для экранов 1–7) ===== -->
+  <header class="hud" aria-label="Навигация">
+    <div class="hud__brand">
+      <span class="logo">Досмотр</span>
+      <span class="hud__sub">Арина Лукинская · дизайнер спецпроектов и&nbsp;UX/UI</span>
+    </div>
+    <span class="hud__case-label" data-case-label hidden></span>
+
+    <div class="board" data-board role="status" aria-live="polite">
+      <div class="board__col board__col--to">
+        <span class="board__label">Куда</span>
+        <span class="flaps flaps--yellow" data-flap="to" data-len="12"></span>
+      </div>
+      <div class="board__col">
+        <span class="board__label">Лоток</span>
+        <span class="flaps" data-flap="tray" data-len="3"></span>
+      </div>
+      <div class="board__col">
+        <span class="board__label">Статус</span>
+        <span class="flaps flaps--yellow" data-flap="status" data-len="auto"></span>
+      </div>
+    </div>
+
+    <div class="hud__actions">
+      <a class="btn btn--light" data-resume target="_blank" rel="noopener">Резюме&nbsp;↓</a>
+      <div class="sound-ctl">
+      <button class="icon-btn" type="button" data-sound aria-pressed="true" aria-expanded="false" aria-controls="sound-menu" aria-label="Настройки звука">
+        <svg width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+          <path d="M2 7.5H5.5L10 3.5V16.5L5.5 12.5H2V7.5Z" fill="currentColor" stroke="currentColor"/>
+          <g class="snd-waves"><path d="M13 7C14.6 8.6 14.6 11.4 13 13M15.5 4.5C18.6 7.6 18.6 12.4 15.5 15.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></g>
+          <g class="snd-off"><path d="M13.5 7.5L18 12.5M18 7.5L13.5 12.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></g>
+        </svg>
+      </button>
+        <div class="sound-menu" id="sound-menu" data-sound-menu hidden>
+          <label class="switch"><input type="checkbox" data-snd="fx" checked><span class="switch__ui" aria-hidden="true"></span><span>Звуки игры</span></label>
+          <label class="switch"><input type="checkbox" data-snd="amb" checked><span class="switch__ui" aria-hidden="true"></span><span>Фон аэропорта</span></label>
+        </div>
+      </div>
+      <a class="btn btn--light" href="#works" data-works-link>Все работы</a>
+      <a class="btn btn--light btn--close" href="#belt" data-close hidden>✕&nbsp;Закрыть дело</a>
+    </div>
+  </header>
+
+  <main id="stage">
+
+    <!-- 0 · Заставка -->
+    <section class="scene scene--splash" data-scene-id="splash" aria-label="Заставка">
+      <div class="splash">
+        <h1 class="logo logo--xl">Досмотр</h1>
+        <p class="splash__sub">Интерактивное портфолио Арины Лукинской</p>
+        <div class="splash__board">
+          <div class="splash__row">
+            <span class="board__label">Табло вылетов</span>
+            <span class="splash__flight">Рейс AR-2026</span>
+          </div>
+          <span class="board__label">Куда</span>
+          <span class="flaps flaps--yellow flaps--lg" data-flap="splash-to" data-len="12"></span>
+          <div class="splash__row splash__row--status">
+            <div><span class="board__label">Статус</span><span class="flaps flaps--yellow flaps--lg" data-flap="splash-status" data-len="8"></span></div>
+            <div><span class="board__label">Готово</span><span class="flaps flaps--yellow flaps--lg" data-flap="splash-pct" data-len="4"></span></div>
+          </div>
+          <div class="splash__lamps" data-lamps aria-hidden="true"></div>
+          <div class="splash__ticker" aria-live="polite"><span data-ticker>Снимаем ремни и&nbsp;часы…</span></div>
+        </div>
+        <button class="btn btn--primary splash__go" type="button" data-go="start" hidden>Пройти на&nbsp;досмотр&nbsp;→</button>
+      </div>
+    </section>
+
+    <!-- 1 · Старт -->
+    <section class="scene scene--start" data-scene-id="start" aria-label="Старт">
+      <picture class="scene__bg"><img src="assets/img/scene-start.webp" alt="Сержант Багажов у&nbsp;стойки досмотра в&nbsp;аэропорту" width="1500" height="1000"></picture>
+    </section>
+
+    <!-- 2 · Паспорт на стойке -->
+    <section class="scene scene--desk" data-scene-id="desk" aria-label="Паспорт на&nbsp;стойке">
+      <div class="fit fit--cover" data-anchor-m="628">
+        <img class="fx scene-img" src="assets/img/scene-desk.webp" alt="Сержант Багажов за&nbsp;стойкой досмотра" width="1248" height="832"
+             style="--x:-30;--y:-30;--w:1500;--h:960;--mx:-468;--my:-120;--mw:1326;--mh:884">
+        <img class="fx scene-img" src="assets/img/scene-desk-hd.webp" alt="" aria-hidden="true" width="2000" height="1250"
+             style="--x:0;--y:19.3;--w:1440;--h:900.2;--mx:-441.4;--my:-76.4;--mw:1272.9;--mh:795.8">
+        <img class="fx pulse-ring only-d" src="assets/icons/pulse-ring.svg" alt="" aria-hidden="true" style="--x:903.1;--y:634;--w:416;--h:156">
+        <img class="fx pulse-ring only-m" src="assets/icons/pulse-ring-m.svg" alt="" aria-hidden="true" style="--x:71;--y:514;--w:308;--h:120">
+        <button class="fx-scale passport-hit" type="button" data-passport aria-label="Подать паспорт"
+                style="--x:887;--y:480.9;--mx:90;--my:530">
+          <span class="passport3d only-d" aria-hidden="true">
+            <span class="passport3d__cover">
+              <img src="assets/img/passport-cover.webp" alt="" width="512" height="683">
+              <b>Паспорт</b><b>Дизайнера</b>
+            </span>
+          </span>
+          <img class="passport-flat only-m" src="assets/img/passport-flat.webp" alt="" width="415" height="134">
+        </button>
+        <span class="fx cord only-d" aria-hidden="true" style="--x:1111.1;--y:601.2;--w:3;--h:44"></span>
+        <div class="fx-scale tag-wrap" style="--x:996.75;--y:520;--mx:88.5;--my:430" aria-hidden="true">
+          <div class="scan-tag">
+            <img class="scan-tag__eye" src="assets/icons/grommet.svg" alt="" width="14" height="14">
+            <span class="scan-tag__text">
+              <span class="scan-tag__kicker">Подозрительный предмет</span>
+              <span class="scan-tag__title">Ваш паспорт</span>
+              <span class="scan-tag__hint">Нажми, чтобы подать</span>
+            </span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3 · Паспорт «Обо мне» -->
+    <section class="scene scene--about" data-scene-id="about" aria-label="Паспорт «Обо мне»">
+      <picture class="scene__bg scene__bg--blur"><img src="assets/img/scene-desk.webp" alt="" width="1248" height="832"></picture>
+      <div class="fit fit--contain">
+        <!-- desktop: разворот -->
+        <div class="fitbox only-d" data-fitbox-d="1000x667">
+          <article class="passport passport--spread" data-passport-book>
+            <div class="passport__paper"><img src="assets/img/passport-texture.webp" alt="" width="1024" height="683"></div>
+            <div class="passport__data">
+              <p class="passport__kicker">Паспорт дизайнера · №&nbsp;0001</p>
+              <div class="passport__id">
+                <img class="passport__photo" src="assets/img/avatar.webp" alt="Арина Лукинская, пластилиновый портрет" width="208" height="260">
+                <h2 class="passport__name">Арина<br>Лукинская</h2>
+              </div>
+              <dl class="passport__fields">
+                <div><dt>Профессия</dt><dd>Дизайнер: графика, спецпроекты, продукт</dd></div>
+                <div><dt>Опыт</dt><dd>Агентство «Ближе» с&nbsp;2023 · 60+ проектов</dd></div>
+                <div><dt>Продукт</dt><dd>UX/UI: Ivi, Ozon, Plate, Т-Банк, Recom+</dd></div>
+                <div><dt>Награды</dt><dd>Silver Mercury 2026 · ХГЧ.рф</dd></div>
+                <div><dt>Инструменты</dt><dd>Figma, нейросети, After Effects (изучаю)</dd></div>
+                <div><dt>Прописка</dt><dd>Санкт-Петербург · удалённо или гибрид</dd></div>
+              </dl>
+            </div>
+            <div class="passport__visas">
+              <p class="passport__visas-title">Визы · открытые направления</p>
+            <span class="stamp stamp--round" style="--c:#cc592e;--r:10deg;left:86.23px;top:144.6px"><i></i><b>Графдизайн</b><small>SMM · визуалы</small><i></i></span>
+            <span class="stamp stamp--oval" style="--c:#214dcc;--r:-6deg;left:276.37px;top:120.08px"><i></i><b>Спецпроекты</b><small>промо · игры</small><i></i></span>
+            <span class="stamp stamp--rect" style="--c:#1f8061;--r:4deg;left:101.88px;top:279.03px"><i></i><b>Продукт</b><small>UX/UI · тесты</small><i></i></span>
+            <span class="stamp stamp--round" style="--c:#7a3d94;--r:-8deg;left:282.74px;top:268.81px"><i></i><b>Презентации</b><small>питчи · КП</small><i></i></span>
+            <span class="stamp stamp--rect" style="--c:#b8800d;--r:-5deg;left:112.43px;top:422.14px"><i></i><b>Нейросети</b><small>3D · генерация</small><i></i></span>
+            <span class="stamp stamp--oval" style="--c:#cc592e;--r:7deg;left:269.4px;top:434.23px"><i></i><b>Арт-контроль</b><small>подрядчики</small><i></i></span>
+            </div>
+          </article>
+        </div>
+      </div>
+      <!-- mobile: раскрыт вверх, вписывается между шапкой и репликой -->
+      <div class="fitbox only-m" data-fitbox-m="322x468">
+          <article class="passport passport--vertical" data-passport-book>
+            <img class="passport__bg" src="assets/img/passport-vertical.webp" alt="" width="644" height="935">
+            <div class="passport__data">
+              <p class="passport__kicker">Паспорт дизайнера · №&nbsp;0001</p>
+              <div class="passport__id">
+                <img class="passport__photo" src="assets/img/avatar.webp" alt="Арина Лукинская, пластилиновый портрет" width="208" height="260">
+                <div>
+                  <h2 class="passport__name">Арина<br>Лукинская</h2>
+                  <p class="passport__role">Дизайнер: графика,<br>спецпроекты, продукт</p>
+                </div>
+              </div>
+              <dl class="passport__fields">
+                <div><dt>Опыт</dt><dd>«Ближе» с&nbsp;2023<br>60+ проектов</dd></div>
+                <div><dt>Награды</dt><dd>Silver Mercury<br>2026</dd></div>
+                <div><dt>Продукт</dt><dd>UX/UI: Ivi, Ozon,<br>Plate, Т-Банк</dd></div>
+                <div><dt>Формат</dt><dd>удалённо<br>или гибрид</dd></div>
+              </dl>
+            </div>
+            <div class="passport__visas">
+              <p class="passport__visas-title">Визы</p>
+            <span class="stamp stamp--round" style="--c:#cc592e;--r:10deg;left:32.93px;top:63.03px"><i></i><b>Графдизайн</b><small>SMM · визуалы</small><i></i></span>
+            <span class="stamp stamp--oval" style="--c:#214dcc;--r:-6deg;left:144.14px;top:45.26px"><i></i><b>Спецпроекты</b><small>промо · игры</small><i></i></span>
+            <span class="stamp stamp--rect" style="--c:#1f8061;--r:4deg;left:229.54px;top:49.65px"><i></i><b>Продукт</b><small>UX/UI · тесты</small><i></i></span>
+            <span class="stamp stamp--round" style="--c:#7a3d94;--r:-8deg;left:55.86px;top:142.56px"><i></i><b>Презентации</b><small>питчи · КП</small><i></i></span>
+            <span class="stamp stamp--rect" style="--c:#b8800d;--r:-5deg;left:149.66px;top:134.79px"><i></i><b>Нейросети</b><small>3D · генерация</small><i></i></span>
+            <span class="stamp stamp--oval" style="--c:#cc592e;--r:7deg;left:229.23px;top:143.45px"><i></i><b>Арт-контроль</b><small>подрядчики</small><i></i></span>
+            </div>
+          </article>
+      </div>
+    </section>
+
+    <!-- 4 · Распаковка -->
+    <!-- 5 · Лента и сканер -->
+    <section class="scene scene--belt" data-scene-id="belt" aria-label="Лента и&nbsp;сканер">
+      <picture class="scene__bg scene__bg--hall"><img src="assets/img/scene-hall.webp" alt="" width="1536" height="1024"></picture>
+      <div class="belt-world" data-belt-world>
+        <div class="bw-band" aria-hidden="true"></div>
+        <nav class="bw-trays" data-belt-trays aria-label="Лотки на&nbsp;ленте"></nav>
+        <div class="xray" data-xray aria-hidden="true">
+          <div class="xray__base"><div class="bw-band bw-band--xray"></div><i class="xray__tone"></i><i class="xray__depth"></i></div>
+          <div class="xray__trays" data-xray-trays></div>
+        </div>
+        <img class="scan-ring" data-scan-ring src="assets/icons/scanner-ring.svg" alt="" aria-hidden="true">
+        <span class="scan-cord" data-scan-cord aria-hidden="true"></span>
+        <div class="scan-tagwrap" data-scan-tagwrap aria-hidden="true">
+          <div class="scan-tag">
+            <img class="scan-tag__eye" src="assets/icons/grommet.svg" alt="" width="14" height="14">
+            <span class="scan-tag__text">
+              <span class="scan-tag__kicker">Подозрительный предмет</span>
+              <span class="scan-tag__title" data-scan-title>Игровой спецпроект</span>
+              <span class="scan-tag__hint">Нажми&nbsp;— откроем дело</span>
+            </span>
+          </div>
+        </div>
+        <img class="fx officer-thumbs only-d" src="assets/img/officer-thumbs.webp" alt="Сержант доволен и&nbsp;показывает палец вверх" width="1184" height="880" style="--x:852;--y:359;--w:753;--h:560;--mx:164;--my:476;--mw:256;--mh:190">
+        <img class="fx officer-surprised only-d" src="assets/img/officer-surprised.webp" alt="Сержант удивлён" width="1000" height="743" style="--x:1000;--y:572;--w:620;--h:460">
+        <span class="fx-scale belt-hint only-m" data-belt-hint style="--x:119;--y:600">↓ ещё 4&nbsp;лотка ниже</span>
+      </div>
+    </section>
+
+    <!-- 6 · Дело -->
+    <section class="scene scene--case" data-scene-id="case" aria-label="Дело">
+      <picture class="scene__bg scene__bg--case">
+        <source media="(max-width: 720px)" srcset="assets/img/case-bg-m.webp">
+        <img src="assets/img/case-bg.webp" alt="" width="864" height="540">
+      </picture>
+      <div class="case-desk only-d" data-case-desk></div>
+      <div class="case-mob only-m" data-case-mob></div>
+      <aside class="case-quip" data-case-quip aria-live="polite">
+        <img class="case-quip__ava" src="assets/img/sarge-avatar.webp" alt="" width="66" height="66">
+        <div class="case-quip__text"><b>Сержант Багажов</b><p data-quip-text></p></div>
+      </aside>
+      <div class="case-actions-m only-m" data-case-actions-m></div>
+    </section>
+
+    <!-- 7 · Финал -->
+    <section class="scene scene--final" data-scene-id="final" aria-label="Годен к&nbsp;вылету">
+      <picture class="scene__bg scene__bg--case">
+        <source media="(max-width: 720px)" srcset="assets/img/case-bg-m.webp">
+        <img src="assets/img/case-bg.webp" alt="" width="864" height="540">
+      </picture>
+      <!-- desktop: горизонтальный талон -->
+      <div class="fitbox only-d" data-fitbox-d="980x440" data-fit-center>
+        <div class="final-box final-box--d">
+          <article class="ticket ticket--h" data-ticket aria-label="Посадочный талон">
+            <img class="ticket__bg" src="assets/img/ticket.webp" alt="" width="1024" height="395">
+            <p class="ticket__head">Посадочный талон · Boarding pass</p>
+            <p class="ticket__head ticket__head--gate">Выход 08</p>
+            <div class="ticket__main">
+              <div class="ticket__route">
+                <div><b class="ticket__code">LED</b><span class="ticket__city">Санкт-Петербург</span></div>
+                <div class="ticket__arrow"><span>- - - - →</span><small>без пересадок</small></div>
+                <div><b class="ticket__code" data-ticket-to>JOB</b><span class="ticket__city" data-ticket-city>Работа мечты</span></div>
+              </div>
+              <dl class="ticket__fields">
+                <div><dt>Пассажир</dt><dd>Арина Лукинская</dd></div>
+                <div><dt>Формат</dt><dd>удалённо / гибрид</dd></div>
+                <div><dt>Место</dt><dd>1A у&nbsp;окна</dd></div>
+                <div><dt>Класс</dt><dd>Дизайн+</dd></div>
+              </dl>
+            </div>
+            <dl class="ticket__stub">
+              <div><dt>Пассажир</dt><dd>Арина Л.</dd></div>
+              <div><dt>Куда</dt><dd data-ticket-to>JOB</dd></div>
+              <div><dt>Посадка</dt><dd>Сразу</dd></div>
+            </dl>
+            <span class="stamp stamp--round ticket__stamp" style="--c:#d96638;--r:12deg" data-ticket-stamp><i></i><b>Годен к<br>вылету</b><small>AL 2026 · 08</small><i></i></span>
+          </article>
+          <nav class="final-links" aria-label="Контакты">
+            <a class="btn btn--light" data-link="telegram" target="_blank" rel="noopener">Telegram</a>
+            <a class="btn btn--light" data-link="mail">Почта</a>
+            <a class="btn btn--light" data-link="behance" target="_blank" rel="noopener">Behance</a>
+            <a class="btn btn--light" data-link="resume" target="_blank" rel="noopener">Резюме PDF</a>
+          </nav>
+        </div>
+      </div>
+      <!-- mobile: вертикальный талон -->
+      <div class="fitbox only-m" data-fitbox-m="342x404">
+        <div class="final-box final-box--m">
+          <article class="ticket ticket--v" data-ticket aria-label="Посадочный талон">
+            <img class="ticket__bg" src="assets/img/ticket-v.webp" alt="" width="889" height="1024">
+            <p class="ticket__head">Посадочный талон</p>
+            <div class="ticket__main">
+              <div class="ticket__route">
+                <div><b class="ticket__code">LED</b><span class="ticket__city">Петербург</span></div>
+                <div class="ticket__arrow"><span>→</span></div>
+                <div><b class="ticket__code" data-ticket-to>JOB</b><span class="ticket__city" data-ticket-city>Работа мечты</span></div>
+              </div>
+              <dl class="ticket__fields">
+                <div><dt>Пассажир</dt><dd>Арина Л.</dd></div>
+                <div><dt>Место</dt><dd>1A</dd></div>
+                <div class="ticket__wide"><dt>Формат</dt><dd>удалённо / гибрид</dd></div>
+              </dl>
+            </div>
+            <span class="stamp stamp--round ticket__stamp" style="--c:#d96638;--r:12deg" data-ticket-stamp><i></i><b>Годен к<br>вылету</b><small>AL 2026 · 08</small><i></i></span>
+            <p class="ticket__foot">Выход 08 · посадка сразу</p>
+          </article>
+          <nav class="final-links" aria-label="Контакты">
+            <a class="btn btn--light" data-link="telegram" target="_blank" rel="noopener">Telegram</a>
+            <a class="btn btn--light" data-link="mail">Почта</a>
+            <a class="btn btn--light" data-link="behance" target="_blank" rel="noopener">Behance</a>
+            <a class="btn btn--light" data-link="resume" target="_blank" rel="noopener">Резюме</a>
+          </nav>
+        </div>
+      </div>
+      <img class="final-officer" src="assets/img/officer-thumbs.webp" alt="Сержант доволен и&nbsp;показывает палец вверх" width="1184" height="880">
+      <div class="toast" data-toast role="status" aria-live="polite" hidden></div>
+    </section>
+
+    <!-- Все работы -->
+    <section class="scene scene--works" data-scene-id="works" aria-labelledby="works-title">
+      <div class="works">
+        <h2 id="works-title" class="works__title">Все работы</h2>
+        <ul class="works__grid" data-works></ul>
+
+        <aside class="contact" aria-labelledby="contact-title">
+          <div class="contact__main">
+            <div class="contact__body">
+              <p class="contact__kicker">Досмотр пройден</p>
+              <h3 class="contact__title" id="contact-title">Давайте полетим вместе</h3>
+              <p class="contact__text">Ищу команду для спецпроектов и&nbsp;UX/UI. Быстрее всего отвечаю в&nbsp;Telegram.</p>
+            </div>
+            <div class="contact__actions">
+              <a class="btn btn--primary contact__tg" data-link="telegram" target="_blank" rel="noopener">Написать в&nbsp;Telegram&nbsp;→</a>
+              <div class="contact__links">
+                <a class="btn btn--ghost" data-link="mail">Почта</a>
+                <a class="btn btn--ghost" data-link="behance" target="_blank" rel="noopener">Behance</a>
+                <a class="btn btn--ghost" data-link="resume" target="_blank" rel="noopener">Резюме</a>
+              </div>
+            </div>
+          </div>
+          <div class="contact__foot">
+            <span class="contact__note">Хотите посмотреть всё ещё раз, с&nbsp;сержантом?</span>
+            <a class="contact__replay" href="#start"><span aria-hidden="true">↺</span> Пройти досмотр заново</a>
+          </div>
+        </aside>
+      </div>
+    </section>
+  </main>
+
+  <!-- Реплика офицера (общая панель) -->
+  <aside class="dialog" data-dialog aria-live="polite" hidden>
+    <span class="dialog__name">Сержант Багажов</span>
+    <span class="dialog__more" aria-hidden="true">▼</span>
+    <p class="dialog__text" data-dialog-text></p>
+    <div class="dialog__actions" data-dialog-actions></div>
+  </aside>
+
+  <!-- Лайтбокс -->
+  <div class="lightbox" data-lightbox role="dialog" aria-modal="true" aria-label="Просмотр фото" hidden>
+    <button class="icon-btn lightbox__close" type="button" data-lightbox-close aria-label="Закрыть">✕</button>
+    <button class="icon-btn lightbox__nav lightbox__nav--prev" type="button" data-lightbox-prev aria-label="Предыдущее фото">←</button>
+    <figure class="lightbox__figure">
+      <img class="lightbox__img" alt="" data-lightbox-img>
+      <figcaption class="lightbox__cap" data-lightbox-cap></figcaption>
+    </figure>
+    <button class="icon-btn lightbox__nav lightbox__nav--next" type="button" data-lightbox-next aria-label="Следующее фото">→</button>
+  </div>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js" defer></script>
+  <script src="js/data.js?v=156" defer></script>
+  <script src="js/sound.js?v=150" defer></script>
+  <script src="js/belt.js?v=150" defer></script>
+  <script src="js/case.js?v=153" defer></script>
+  <script src="js/app.js?v=155" defer></script>
+</body>
+</html>
