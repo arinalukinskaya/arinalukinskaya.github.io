@@ -1072,3 +1072,5 @@ body:not([data-scene="case"]) .case-quip { display: none; }
 
 /* v158: фокус-цели ссылки пропуска игры без рамки */
 #works:focus, .works__title:focus { outline: none; }
+
+#stage:focus { outline: none; }
